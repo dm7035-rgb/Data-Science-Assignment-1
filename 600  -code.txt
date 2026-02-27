@@ -1,0 +1,131 @@
+          600  -code
+==================================================
+        COMPREHENSIVE EMPLOYEE DATA ANALYSIS
+==================================================
+
+[1] DATA PREVIEW (First 5 Rows):
+----------------------------------------
+   EmployeeID  Age  Experience  Salary  Department
+0         601   25           3   34000          HR
+1         602   40          14   98000          IT
+2         603   34           8   67000       Sales
+3         604   29           5   51000     Finance
+4         605   50          25  145000  Management
+
+[2] DATASET STRUCTURE & INFO:
+----------------------------------------
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 7 entries, 0 to 6
+Data columns (total 5 columns):
+ #   Column      Non-Null Count  Dtype 
+---  ------      --------------  ----- 
+ 0   EmployeeID  7 non-null      int64 
+ 1   Age         7 non-null      int64 
+ 2   Experience  7 non-null      int64 
+ 3   Salary      7 non-null      int64 
+ 4   Department  7 non-null      object
+dtypes: int64(4), object(1)
+memory usage: 408.0+ bytes
+
+[3] DESCRIPTIVE STATISTICAL SUMMARY:
+----------------------------------------
+            count          mean           std      min      25%      50%      75%       max
+EmployeeID    7.0    604.000000      2.160247    601.0    602.5    604.0    605.5     607.0
+Age           7.0     33.857143      8.668498     25.0     28.0     32.0     37.0      50.0
+Experience    7.0      9.142857      8.029707      2.0      4.0      7.0     11.0      25.0
+Salary        7.0  70428.571429  39152.935790  34000.0  44500.0  60000.0  82500.0  145000.0
+
+[4] MEASURES OF CENTRAL TENDENCY (Numeric Columns):
+----------------------------------------
+MEAN:
+EmployeeID      604.000000
+Age              33.857143
+Experience        9.142857
+Salary        70428.571429
+dtype: float64
+
+MEDIAN:
+EmployeeID      604.0
+Age              32.0
+Experience        7.0
+Salary        60000.0
+dtype: float64
+
+MODE:
+EmployeeID      601
+Age              25
+Experience        2
+Salary        34000
+Name: 0, dtype: int64
+
+[5] MEASURES OF DISPERSION (Numeric Columns):
+----------------------------------------
+VARIANCE:
+EmployeeID    4.666667e+00
+Age           7.514286e+01
+Experience    6.447619e+01
+Salary        1.532952e+09
+dtype: float64
+
+STANDARD DEVIATION:
+EmployeeID        2.160247
+Age               8.668498
+Experience        8.029707
+Salary        39152.935790
+dtype: float64
+
+[6] DEPARTMENT-WISE ANALYSIS (Pandas GroupBy):
+----------------------------------------
+Average Salary by Department:
+Department   Salary
+   Finance  51000.0
+        HR  34000.0
+        IT  98000.0
+Management 145000.0
+ Marketing  60000.0
+Operations  38000.0
+     Sales  67000.0
+
+Number of Employees in each Department:
+Department
+HR            1
+IT            1
+Sales         1
+Finance       1
+Management    1
+Operations    1
+Marketing     1
+
+[7] CORRELATION MATRIX:
+----------------------------------------
+                 Age  Experience    Salary
+Age         1.000000    0.989249  0.997567
+Experience  0.989249    1.000000  0.995892
+Salary      0.997567    0.995892  1.000000
+
+[8] ADVANCED NUMPY OPERATIONS (Salary Array):
+----------------------------------------
+Salary Array (Raw): [ 34000  98000  67000  51000 145000  38000  60000]
+Minimum Salary: ₹34,000.00
+Maximum Salary: ₹145,000.00
+Mean Salary:    ₹70,428.57
+Std Deviation:  ₹36,248.57
+
+Salary Percentiles:
+  25th Percentile (Q1): ₹44,500.00
+  50th Percentile (Q2/Median): ₹60,000.00
+  75th Percentile (Q3): ₹82,500.00
+
+[9] EXTREME VALUES (Highest & Lowest Earners):
+----------------------------------------
+Highest Earner Details:
+ EmployeeID Department  Salary
+        605 Management  145000
+
+Lowest Earner Details:
+ EmployeeID Department  Salary
+        601         HR   34000
+
+==================================================
+                 END OF REPORT
+================================================== 
